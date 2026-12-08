@@ -4,7 +4,11 @@ Ce document encadre les fichiers firmware RIDENOVA SOS Connect publiés dans ce 
 
 ## 1. Titulaire des droits
 
-Le firmware RIDENOVA SOS Connect appartient au projet RIDENOVA R1, dont le fondateur est Monsieur Philippe Rancillac. Tous les droits non expressément accordés par le présent document sont réservés.
+Le firmware RIDENOVA SOS Connect est la propriété de Ride Nova, dont le fondateur est Monsieur Philippe Rancillac.
+
+Les droits attachés à ce firmware ont été enregistrés auprès de l'Institut national de la propriété industrielle (INPI), sous les numéros suivants : [numéros d'enregistrement INPI à compléter].
+
+Tous les droits non expressément accordés par le présent document sont réservés.
 
 ## 2. Usage autorisé
 
