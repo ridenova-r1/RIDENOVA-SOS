@@ -14,6 +14,16 @@ Tous les droits non expressément accordés par le présent document sont réser
 
 Le firmware peut être téléchargé, vérifié et installé sur un boîtier RIDENOVA SOS Connect que vous possédez, à des fins personnelles et non commerciales.
 
+## 2 bis. Application compagnon
+
+L'application compagnon RIDENOVA (Android, iOS ou autre) n'est pas couverte par le présent document. Elle n'est pas libre d'utilisation : aucune licence n'est accordée pour l'installer au-delà de ce que prévoit son distributeur, la copier, la modifier, la décompiler, la distribuer ou la revendre, sauf accord écrit préalable du fondateur.
+
+Le téléchargement du firmware n'emporte aucun droit sur l'application.
+
+## 2 ter. Identification du firmware
+
+Le firmware porte la mention d'identification suivante : « RIDENOVA — firmware propriété de Ride Nova ». Les empreintes SHA-256 publiées dans le dépôt permettent de vérifier qu'un fichier correspond bien à une version officielle. Toute copie modifiée, retirée de son contexte ou présentée comme officielle sans accord du fondateur reste soumise aux conditions ci-dessus.
+
 ## 3. Usages interdits sans accord préalable
 
 Sont interdits, sauf accord écrit préalable du fondateur :
