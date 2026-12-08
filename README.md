@@ -2,9 +2,13 @@
 
 > Licence : le firmware est soumis aux conditions du fichier [LICENCE.md](LICENCE.md). Usage personnel et non commercial ; toute vente soumise à l'accord préalable du fondateur.
 
-Système d'alerte de chute pour moto, **sans carte SIM** : il utilise le téléphone du motard pour envoyer les SMS. Projet open source de la gamme [RIDENOVA](https://ridenova-r1.com).
+Système d'alerte de chute pour moto, **sans carte SIM** : il utilise le téléphone du motard pour envoyer les SMS. Projet à code source accessible pour usage non commercial de la gamme [RIDENOVA](https://ridenova-r1.com).
 
 > ⚠️ **Prototype en développement.** RIDENOVA SOS n'est pas un dispositif de secours certifié. Il ne remplace ni les services d'urgence ni votre vigilance.
+
+## Usage non commercial
+
+Le firmware est destiné à un usage personnel et non commercial. Il ne peut pas être vendu ni intégré à un produit destiné à la vente sans accord écrit préalable de Philippe Rancillac. Pour tout projet commercial, contactez le fondateur via [ridenova-r1.com](https://ridenova-r1.com) afin de convenir des modalités d'un accord.
 
 ## Le matériel
 
