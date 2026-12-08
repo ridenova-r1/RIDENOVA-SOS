@@ -1,41 +1,56 @@
 # RIDENOVA SOS Connect
 
-Système d'alerte de chute pour moto qui fonctionne avec le téléphone du motard. Projet open source de la gamme [RIDENOVA](https://ridenova-r1.com).
+Système d'alerte de chute pour moto, **sans carte SIM** : il utilise le téléphone du motard pour envoyer les SMS. Projet open source de la gamme [RIDENOVA](https://ridenova-r1.com).
 
 > ⚠️ **Prototype en développement.** RIDENOVA SOS n'est pas un dispositif de secours certifié. Il ne remplace ni les services d'urgence ni votre vigilance.
 
-## Principe
+## Le matériel
 
-- Un boîtier installé sous la selle, basé sur le **M5StickC PLUS**.
-- Un **bouton SOS déporté** au guidon.
-- Une liaison **Bluetooth** avec le téléphone.
-- Une **application Android** qui affiche l'inclinaison, la batterie du boîtier, l'état de la connexion et celui du GPS.
+- **Le boîtier**, installé sous la selle. Il est basé sur le **M5StickC PLUS** (ESP32, centrale inertielle avec accéléromètre et gyroscope, petite batterie). C'est lui qui détecte la chute.
+- **Le bouton SOS**, fixé au guidon et relié au boîtier. Il sert aussi à déclencher une alerte à la main.
+- **Le téléphone du motard**, relié au boîtier en **Bluetooth**. Il fournit la position GPS et envoie les SMS. Aucune carte SIM n'est nécessaire dans le boîtier.
+- **Le kit Bluetooth du casque** (facultatif), pour entendre le message vocal.
 
-## Après une chute détectée
+## Ce qui se passe après une chute
 
-1. Le prototype demande une validation vocale.
-2. Sans réponse après 20 secondes, un SMS est envoyé aux proches enregistrés, avec la position si elle est disponible.
+1. **Détection.** Le boîtier détecte la chute et prévient le téléphone en quelques secondes.
+2. **Message vocal.** Un message vocal est diffusé dans le kit Bluetooth du casque ou sur le téléphone. Le motard confirme ou annule l'alerte (fausse alerte, moto simplement couchée…).
+3. **Premier SMS.** Sans réponse au bout de **5 secondes**, un premier SMS part vers les proches enregistrés, avec la position GPS.
+4. **SMS au 114 (prévu).** Si rien ne bouge toujours, un SMS est envoyé au **114** avec la position et le numéro du téléphone, pour que le 114 puisse essayer de rappeler.
+5. **Les secours (prévu).** Sans réponse au rappel, le 114 peut envoyer directement les pompiers sur la position.
 
-La détection et l'envoi doivent encore être validés sur le matériel et sur le téléphone.
+> ℹ️ **Les étapes 4 et 5 ne fonctionnent pas encore.** Une demande auprès du 114 est en attente de validation officielle. Tant qu'elle n'est pas validée, l'alerte est envoyée **uniquement aux proches enregistrés**. Le 114 est réservé aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques.
 
-## Urgence 114
+La détection de chute et l'envoi des SMS doivent encore être validés sur le matériel et sur le téléphone.
 
-Une liaison avec Urgence 114 est à l'étude et reste soumise à une validation officielle. Aujourd'hui, l'alerte est envoyée **uniquement aux proches enregistrés**.
+## L'application
 
-Le 114 est réservé aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques.
+L'application Android existe déjà. Elle permet de :
+
+- voir l'**angle d'inclinaison** de la moto en direct ;
+- voir la batterie du boîtier, l'état de la connexion Bluetooth et celui du GPS ;
+- **calibrer le gyroscope** du boîtier ;
+- **mettre à jour le firmware** du boîtier.
+
+## Le boîtier en plastique
+
+- Les fichiers **STL** du boîtier seront publiés dans ce dépôt, pour l'imprimer vous-même.
+- Le boîtier pourra aussi être **commandé directement** sur [ridenova-r1.com](https://ridenova-r1.com).
 
 ## Avancement
 
 | Élément | État |
 | --- | --- |
-| Boîtier M5StickC PLUS + bouton déporté | Prototype |
-| Application Android | Prototype |
+| Boîtier M5StickC PLUS + bouton SOS au guidon | Prototype |
+| Application Android | Disponible (prototype) |
 | Application iPhone | À l'étude |
-| Firmware, schémas et fichiers du boîtier | À venir dans ce dépôt |
+| Firmware du boîtier | En cours, bientôt dans ce dépôt |
+| Fichiers STL du boîtier | Bientôt dans ce dépôt |
+| SMS au 114 | Demande en attente de validation |
 
 ## Voir aussi
 
-- [RIDENOVA SOS 4G](https://github.com/ridenova-r1/RIDENOVA-SOS-4G) : le projet de boîtier autonome, avec son propre module cellulaire.
+- [RIDENOVA SOS 4G](https://github.com/ridenova-r1/RIDENOVA-SOS-4G) : le projet de boîtier autonome, avec sa propre carte SIM.
 - [RIDENOVA R1](https://github.com/ridenova-r1/RIDENOVA-R1) : le tableau de bord moto connecté.
 - Site du projet : [ridenova-r1.com](https://ridenova-r1.com)
 
