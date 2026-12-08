@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="600" viewBox="0 0 850 600" role="img" aria-labelledby="titre texte"><title id="titre">Implantation de principe du PCB RIDENOVA SOS V2 REV 1.0</title><desc id="texte">Vue de dessus de la carte 100 par 55 millimètres avec connecteurs, protections, LED et support du M5StickC PLUS.</desc><style>text{font-family:Arial,sans-serif}.head{font-size:27px;font-weight:700;fill:#edf5ff}.sub{font-size:15px;fill:#adbed0}.part{font-size:13px;font-weight:700;fill:#e2edf4}.micro{font-size:11px;fill:#c4d2de}.boardtitle{font-size:19px;font-weight:700;fill:#f4f8fc}.owner{font-size:14px;font-weight:700;fill:#ffd0a8}.label{font-size:14px;fill:#cbd9e6}</style>
+<rect x="0" y="0" width="850" height="600" rx="0" fill="#111923" stroke="#111923"/>
+<text class="head" x="34" y="40">RIDENOVA SOS V2 · PCB REV 1.0</text><text class="sub" x="35" y="65">Vue de dessus · implantation de principe</text>
+<path d="M124 99H724M124 91v16M724 91v16M752 115v330M744 115h16M744 445h16" stroke="#a3b6c8" fill="none"/>
+<text class="label" x="398" y="94">100 mm</text><text class="label" x="762" y="285">55 mm</text>
+<rect x="124" y="115" width="600" height="330" rx="16" fill="#202d35" stroke="#8197a8"/>
+<circle cx="154" cy="145" r="15" fill="#72808b"/><circle cx="154" cy="145" r="9.6" fill="#111922"/>
+<circle cx="154" cy="415" r="15" fill="#72808b"/><circle cx="154" cy="415" r="9.6" fill="#111922"/>
+<circle cx="694" cy="145" r="15" fill="#72808b"/><circle cx="694" cy="145" r="9.6" fill="#111922"/>
+<circle cx="694" cy="415" r="15" fill="#72808b"/><circle cx="694" cy="415" r="9.6" fill="#111922"/>
+<text class="boardtitle" x="188" y="163">RIDENOVA SOS V2</text>
+<text class="micro" x="188" y="185">REV 1.0 · FR4 1,6 mm · double face</text>
+<rect x="192" y="225" width="44" height="24" rx="3" fill="#e2e7ec" stroke="#8996a2"/><rect x="201" y="232" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="216" y="232" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><text class="part" x="192" y="216">J1</text><text class="micro" x="192" y="268">Entrée 5 V</text>
+<rect x="192" y="340" width="44" height="24" rx="3" fill="#e2e7ec" stroke="#8996a2"/><rect x="201" y="347" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="216" y="347" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><text class="part" x="192" y="331">J2</text><text class="micro" x="192" y="383">SOS 2 broches</text>
+<rect x="473" y="342" width="134" height="24" rx="3" fill="#e2e7ec" stroke="#8996a2"/><rect x="482" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="497" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="512" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="527" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="542" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="557" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="572" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="587" y="349" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><text class="part" x="473" y="333">J3</text><text class="micro" x="473" y="385">Support M5Stick · 8 broches</text>
+<rect x="566" y="224" width="74" height="24" rx="3" fill="#e2e7ec" stroke="#8996a2"/><rect x="575" y="231" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="590" y="231" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="605" y="231" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><rect x="620" y="231" width="10" height="10" rx="2" fill="#1c2633" stroke="#465360"/><text class="part" x="566" y="215">J4</text><text class="micro" x="566" y="267">Grove · 4 broches</text>
+<rect x="443" y="146" width="224" height="50" rx="8" fill="#34251d" stroke="#f4a66f" stroke-dasharray="6 4"/>
+<text class="owner" x="455" y="170">M5StickC PLUS démontable</text>
+<text class="micro" x="455" y="186">Pose par Philippe · emplacement de principe</text>
+<rect x="313" y="218" width="58" height="32" rx="3" fill="#101a23" stroke="#7594a6"/>
+<text class="micro" x="320" y="238">PCA9536</text>
+<text class="part" x="310" y="209">U1</text>
+<rect x="287" y="279" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="293" y="280" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="289" y="274">R1</text>
+<rect x="327" y="279" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="333" y="280" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="329" y="274">R2</text>
+<rect x="367" y="279" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="373" y="280" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="369" y="274">R3</text>
+<rect x="407" y="279" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="413" y="280" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="409" y="274">R4</text>
+<rect x="287" y="313" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="293" y="314" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="289" y="308">R5</text>
+<rect x="327" y="313" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="333" y="314" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="329" y="308">R6</text>
+<rect x="367" y="313" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="373" y="314" width="16" height="10" rx="1" fill="#252b33" stroke="#303a43"/><text class="micro" x="369" y="308">R7</text>
+<rect x="293" y="379" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="299" y="380" width="16" height="10" rx="1" fill="#9e7e5d" stroke="#303a43"/><text class="micro" x="295" y="374">C1</text>
+<rect x="336" y="379" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="342" y="380" width="16" height="10" rx="1" fill="#9e7e5d" stroke="#303a43"/><text class="micro" x="338" y="374">C2</text>
+<rect x="379" y="379" width="28" height="12" rx="2" fill="#c9a175" stroke="#64747e"/><rect x="385" y="380" width="16" height="10" rx="1" fill="#9e7e5d" stroke="#303a43"/><text class="micro" x="381" y="374">C3</text>
+<rect x="384" y="217" width="27" height="15" rx="5" fill="#26303b" stroke="#627788"/>
+<text class="micro" x="384" y="252">ESD</text>
+<circle cx="493" cy="272" r="8" fill="#75e8ab" stroke="#e2ece9"/>
+<text class="micro" x="484" y="296">D1</text>
+<circle cx="529" cy="272" r="8" fill="#79cafe" stroke="#e2ece9"/>
+<text class="micro" x="520" y="296">D2</text>
+<circle cx="565" cy="272" r="8" fill="#ffcc82" stroke="#e2ece9"/>
+<text class="micro" x="556" y="296">D3</text>
+<rect x="125" y="473" width="599" height="42" rx="6" fill="#2b241f" stroke="#f4a66f"/>
+<text class="owner" x="140" y="491">Alimentation 5 V externe · pose et câblage par Philippe</text><text class="micro" x="140" y="507">Le fournisseur assemble J1–J4, le PCA9536, les LED, les passifs et les protections.</text>
+<text class="label" x="125" y="545">4 trous M3 · cotes provisoires · positions indicatives</text>
+<text class="sub" x="125" y="570">Routage, empreintes et fichiers de fabrication à valider.</text>
+</svg>
